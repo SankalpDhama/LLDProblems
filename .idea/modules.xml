@@ -2,9 +2,12 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/ApplyCoupons/ApplyCoupons.iml" filepath="$PROJECT_DIR$/ApplyCoupons/ApplyCoupons.iml" />
       <module fileurl="file://$PROJECT_DIR$/LLD.iml" filepath="$PROJECT_DIR$/LLD.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ParkingLot/ParkingLot.iml" filepath="$PROJECT_DIR$/ParkingLot/ParkingLot.iml" />
       <module fileurl="file://$PROJECT_DIR$/SnakesAndLadders/SnakesAndLadders.iml" filepath="$PROJECT_DIR$/SnakesAndLadders/SnakesAndLadders.iml" />
       <module fileurl="file://$PROJECT_DIR$/TicTacToe/TicTacToe.iml" filepath="$PROJECT_DIR$/TicTacToe/TicTacToe.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TrafficSignal/TrafficSignal.iml" filepath="$PROJECT_DIR$/TrafficSignal/TrafficSignal.iml" />
     </modules>
   </component>
 </project>
