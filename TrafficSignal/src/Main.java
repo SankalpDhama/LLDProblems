@@ -2,7 +2,7 @@
 public class Main {
     public static void main(String[] args) {
         TrafficSignal signal = new TrafficSignal();
-        int i = 200;
+        int i = 100;
         while (i-- >= 0) {
             signal.show();
             signal.change();
